@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Rindra Elian</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="entete">
+   <a class="logo" href="index.html" aria-label="Rindra, accueil">
+      <svg width="40" height="40" viewBox="0 0 96 96" aria-hidden="true">
+        <rect x="4" y="4" width="88" height="88" rx="20" fill="#151c33" stroke="#26304f" stroke-width="2"/>
+        <path d="M30 32 L14 48 L30 64" fill="none" stroke="#6bb6ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M66 32 L82 48 L66 64" fill="none" stroke="#6bb6ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M38 66 V30 H52 A9 9 0 0 1 52 48 H38 M52 48 L60 66" fill="none" stroke="#ff7a93" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="logo-text"><span class="b">&lt;</span>rindra<span class="p">/&gt;</span></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <ul class="menu">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../page/projet.html">Projets</a></li>
+        <li><a href="../page/contacte.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-titre">Contact</h1>
+    <p class="page-sous-titre">Un projet, une question, une proposition ? Écrivez-moi, je réponds rapidement.</p>
+
+    <div class="contact-grille">
+      <ul class="coordonnees">
+        <li><span>E-mail</span><a href="mailto:rindraellian19@gmail.com">rindraellian19@gmail.com</a></li>
+        <li><span>GitHub</span><a href="https://github.com/rindraellian">github.com/rindraellian</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/rindra-elian">linkedin.com/in/rindra-elian</a></li>
+      </ul>
+
+      <form action="mailto:rindraellian19@gmail.com" method="post" enctype="text/plain">
+        <label>Nom
+          <input type="text" name="nom" required>
+        </label>
+        <label>E-mail
+          <input type="email" name="email" required>
+        </label>
+        <label>Message
+          <textarea name="message" required></textarea>
+        </label>
+        <button class="bouton plein" type="submit">Envoyer le message</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="pied">
+    <p>© 2026 Votre Nom. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>
